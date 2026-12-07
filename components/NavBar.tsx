@@ -42,7 +42,7 @@ const NavBar = ({ children }: { children: React.ReactNode }) => {
           </Link>
 
           <div className="grid h-fit">
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
               <a
                 className="text-sm text-white hover:underline hover:font-bold"
                 href="https://x.com/STACCoverflow"
@@ -59,6 +59,24 @@ const NavBar = ({ children }: { children: React.ReactNode }) => {
                 rel="noopener noreferrer"
               >
                 [support]
+              </a>
+
+              <a
+                className="text-sm text-white hover:underline hover:font-bold"
+                href="https://noflowers.fyi"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                [No Flowers]
+              </a>
+
+              <a
+                className="text-sm text-white hover:underline hover:font-bold"
+                href="https://aichat.fyi"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                [aichat.fyi]
               </a>
             </div>
 
